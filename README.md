@@ -1,16 +1,51 @@
-## Hi there 👋
+# Alexander Petrov
 
-<!--
-**Caside/Caside** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Lead Analytics Engineer · Data modeling, marketing analytics and AI products**
 
-Here are some ideas to get you started:
+[CV in Russian](./CV_RU.md)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[me@apetrov.pro](mailto:me@apetrov.pro) · [LinkedIn](https://www.linkedin.com/in/apetrov-pro/) · [Telegram @Caside](https://t.me/Caside)
+
+## About
+
+Hi, I’m Alexander. I build data warehouses and marketing analytics products.
+
+I’ve written **630 production dbt models**. My commits include **325,370 lines of source code** and **342,478 lines of documentation**.
+
+## Technical stack
+
+- **Analytics engineering** — SQL, dbt, Jinja, Cube, DWH design, ETL, ELT, Dagster, Airbyte, Data Governance, pandas, scikit-learn
+- **Data platforms** — ClickHouse, PostgreSQL, BigQuery, Trino, Google Cloud Storage, Amazon S3, Snowflake, Databricks, Redshift, SQL Server and Azure SQL
+- **BI and CRM** — Apache Superset, Looker Studio, Redash, GoodData, Power BI, Tableau, Salesforce, HubSpot
+- **Development** — Git, GitHub Actions, Jenkins, Docker, Kubernetes, Python, Cursor, Claude Code and Codex
+- **Languages** — Russian, English
+
+## Experience
+
+### [Improvado](https://improvado.io/) · 2020–Present
+
+**Transformation Team Lead (Lead Analytics Engineer)**
+
+I started in data science, moved into product analytics and now lead four analytics engineers. I’ve hired engineers for the team, set individual goals, run performance reviews and planned project work.
+
+- **Marketing Common Data Model (MCDM).** Cut setup time for standard cross-channel reporting from several days to about 10 minutes. Rebuilt the reporting models in dbt and Jinja, standardizing data from 50 marketing sources across 30 reporting templates. Customers can now customize mappings in the product UI.
+- **Creative Analytics.** Led development of a product that tags ad images and videos by character, object and storyline. Marketers can see which combinations perform best, pause underperforming ads, reallocate budget and generate new creatives from the product’s recommendations.
+- **Agent-powered pipeline setup.** Wrote and tested the instructions an AI agent follows to select tools and deploy a customer’s data pipeline. The instructions work across language models.
+- **Datameer migration.** Owned the multi-tenant transformation platform serving 20+ customers, defined requirements for its replacement and led the migration of 25 pipelines to Improvado’s platform, saving about $200,000 per year.
+- **ClickHouse data warehouses.** Developed the internal warehouse for product, CRM and finance analytics, with 1,200 dbt models, 750 tests and 6B+ rows. Added business metadata that helped AI assistants select relevant tables and columns when generating SQL. Also worked with a separate multi-tenant customer warehouse with 300B+ rows.
+- **Marketing Data Governance.** Designed and tested rules that detect and flag violations in customer marketing data. The product supports agent-assisted fixes and lets users update settings directly on connected platforms.
+- **Custom data products.** Designed and built production data products and pipelines around enterprise customers’ requirements, including B2B marketing attribution that combined ad spend, CRM deals and web analytics. Delivered 450+ transformation models, including 130+ custom dbt models for enterprise clients. Built proofs of concept for Sales Engineering to demonstrate that Improvado could meet prospects’ technical requirements.
+
+### Federal Treasury · 2013–2020
+
+Analyzed stock levels, procurement, financial data and IT inventory (computers, servers and office equipment) for an organization with 400+ employees. Coordinated user support and helped roll out new information systems and improve existing ones. Supported Oracle E-Business Suite and corrected accounting entries in Oracle Database.
+
+## Education
+
+**Tomsk State University** · Faculty of Applied Mathematics and Cybernetics\
+Master's degree in Mathematical Methods in Economics · 2012
+
+## Additional projects
+
+- **Marketing Knowledge Graph MVP.** Modeled marketing entities and relationships in Protégé (OWL/BFO) and Stardog to guide SQL generation for customer reporting.
+- **Lead generation.** Built pipelines for Improvado and external clients to clean and combine prospect data, score leads and identify mutual LinkedIn connections who could make an introduction.
