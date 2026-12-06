@@ -31,7 +31,7 @@ As team lead, I’ve hired engineers, set individual goals and run performance r
 **Selected projects at Improvado**
 
 - **Marketing Common Data Model (MCDM).** Rebuilt the model in dbt and Jinja, standardizing data from 50 marketing sources across 30 reporting templates. Cut setup time for cross-channel reports from several days to **10 minutes**.
-- **Datameer migration.** Owned the transformation platform serving 20+ customers. Defined requirements for its replacement and led the migration of 25 pipelines, saving about **$200,000 a year**.
+- **Datameer migration.** Owned a big data transformation platform built on Spark, Hadoop and Hive that served 20+ customers. Defined requirements for its replacement and led the migration of 25 pipelines, saving about **$200,000 a year**.
 - **ClickHouse.** Developed an internal warehouse with 6B+ rows, 1,200 dbt models and 750 tests. Added metadata that helps AI assistants choose tables and columns for SQL queries.
 - **Creative Analytics.** Led development of a product that tags ad images and videos. Marketers can see which storylines perform best and reallocate budget directly from the dashboard.
 - **Client solutions.** Built 450+ transformation models, including 130+ custom dbt models. Implemented B2B marketing attribution for three clients by connecting ad spend, web analytics and CRM deals.
