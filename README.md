@@ -2,7 +2,7 @@
 
 **Lead Analytics Engineer · Data modeling, marketing analytics and AI products**
 
-[CV in Russian](./CV_RU.md)
+[🌐 CV in Russian](./CV_RU.md)
 
 [me@apetrov.pro](mailto:me@apetrov.pro) · [LinkedIn](https://www.linkedin.com/in/apetrov-pro/) · [Telegram @Caside](https://t.me/Caside)
 
@@ -12,7 +12,7 @@ Hi, I’m Alexander. I build data warehouses and marketing analytics products.
 
 I’ve written **630 production dbt models**. My commits include **325,370 lines of source code** and **342,478 lines of documentation**.
 
-## Technical stack
+## 🛠 Technical stack
 
 - **Analytics engineering** — SQL, dbt, Jinja, Cube, DWH design, ETL, ELT, Dagster, Airbyte, Data Governance, pandas, scikit-learn
 - **Data platforms** — ClickHouse, PostgreSQL, BigQuery, Trino, Google Cloud Storage, Amazon S3, Snowflake, Databricks, Redshift, SQL Server and Azure SQL
@@ -20,7 +20,7 @@ I’ve written **630 production dbt models**. My commits include **325,370 lines
 - **Development** — Git, GitHub Actions, Jenkins, Docker, Kubernetes, Python, Cursor, Claude Code and Codex
 - **Languages** — Russian, English
 
-## Experience
+## 💼 Experience
 
 ### [Improvado](https://improvado.io/) · 2020–Present
 
@@ -40,7 +40,7 @@ I started in data science, moved into product analytics and now lead four analyt
 
 Analyzed stock levels, procurement, financial data and IT inventory (computers, servers and office equipment) for an organization with 400+ employees. Coordinated user support and helped roll out new information systems and improve existing ones. Supported Oracle E-Business Suite and corrected accounting entries in Oracle Database.
 
-## Education
+## 🎓 Education
 
 **Tomsk State University** · Faculty of Applied Mathematics and Cybernetics\
 Master's degree in Mathematical Methods in Economics · 2012

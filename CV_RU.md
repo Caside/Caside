@@ -2,7 +2,7 @@
 
 **Lead Analytics Engineer · Моделирование данных, маркетинговая аналитика и AI-продукты**
 
-[Английская версия](./README.md)
+[🌐 Английская версия](./README.md)
 
 [me@apetrov.pro](mailto:me@apetrov.pro) · [LinkedIn](https://www.linkedin.com/in/apetrov-pro/) · [Telegram @Caside](https://t.me/Caside)
 
@@ -12,7 +12,7 @@
 
 Я написал **630 продакшн-моделей dbt**. В моих коммитах — **325 370 строк исходного кода** и **342 478 строк документации**.
 
-## Технологии
+## 🛠 Технологии
 
 - **Аналитическая инженерия** — SQL, dbt, Jinja, Cube, проектирование DWH, ETL, ELT, Dagster, Airbyte, Data Governance, pandas, scikit-learn
 - **Платформы данных** — ClickHouse, PostgreSQL, BigQuery, Trino, Google Cloud Storage, Amazon S3, Snowflake, Databricks, Redshift, SQL Server и Azure SQL
@@ -20,7 +20,7 @@
 - **Разработка** — Git, GitHub Actions, Jenkins, Docker, Kubernetes, Python, Cursor, Claude Code и Codex
 - **Языки** — русский, английский
 
-## Опыт работы
+## 💼 Опыт работы
 
 ### [Improvado](https://improvado.io/) · 2020–н. в.
 
@@ -40,7 +40,7 @@
 
 Анализировал складские остатки, закупки, финансовые данные и парк ИТ-оборудования (компьютеры, серверы и оргтехника) в организации с 400+ сотрудниками. Координировал поддержку пользователей, участвовал во внедрении новых и доработке действующих информационных систем. Сопровождал Oracle E-Business Suite и корректировал учётные проводки в Oracle Database.
 
-## Образование
+## 🎓 Образование
 
 **Томский государственный университет** · Факультет прикладной математики и кибернетики\
 Специалитет, «Математические методы в экономике» · 2012
