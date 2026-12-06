@@ -4,8 +4,6 @@
 
 [🌐 Английская версия](./README.md)
 
-[me@apetrov.pro](mailto:me@apetrov.pro) · [LinkedIn](https://www.linkedin.com/in/apetrov-pro/) · [Telegram @Caside](https://t.me/Caside)
-
 ## О себе
 
 Привет! Я Александр. Строю хранилища данных и разрабатываю продукты для маркетинговой аналитики.
@@ -49,3 +47,10 @@
 
 - **MVP маркетингового графа знаний.** Моделировал маркетинговые сущности и связи в Protégé (OWL/BFO) и Stardog для генерации SQL-запросов к клиентским данным.
 - **Лидогенерация.** Для Improvado и внешних клиентов строил пайплайны, которые очищали и объединяли данные о лидах, оценивали их по заданным критериям и находили общих знакомых в LinkedIn, через которых можно выйти на контакт.
+
+## Контакты
+
+📩 Email: [me@apetrov.pro](mailto:me@apetrov.pro)\
+🔗 LinkedIn: [linkedin.com/in/apetrov-pro](https://www.linkedin.com/in/apetrov-pro/)\
+🔗 Telegram: [@Caside](https://t.me/Caside)\
+💻 GitHub: [github.com/Caside](https://github.com/Caside)

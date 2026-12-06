@@ -4,8 +4,6 @@
 
 [🌐 CV in Russian](./CV_RU.md)
 
-[me@apetrov.pro](mailto:me@apetrov.pro) · [LinkedIn](https://www.linkedin.com/in/apetrov-pro/) · [Telegram @Caside](https://t.me/Caside)
-
 ## About
 
 Hi, I’m Alexander. I build data warehouses and marketing analytics products.
@@ -49,3 +47,10 @@ Master's degree in Mathematical Methods in Economics · 2012
 
 - **Marketing Knowledge Graph MVP.** Modeled marketing entities and relationships in Protégé (OWL/BFO) and Stardog to guide SQL generation for customer reporting.
 - **Lead generation.** Built pipelines for Improvado and external clients to clean and combine prospect data, score leads and identify mutual LinkedIn connections who could make an introduction.
+
+## Contacts
+
+📩 Email: [me@apetrov.pro](mailto:me@apetrov.pro)\
+🔗 LinkedIn: [linkedin.com/in/apetrov-pro](https://www.linkedin.com/in/apetrov-pro/)\
+🔗 Telegram: [@Caside](https://t.me/Caside)\
+💻 GitHub: [github.com/Caside](https://github.com/Caside)
