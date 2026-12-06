@@ -6,9 +6,9 @@
 
 ## About
 
-Hi, I’m Alexander. I build data warehouses and marketing analytics products.
+I’m an analyst who loves building products. At Improvado, my team and I help marketers bring data from different channels together and see which ads work. I lead four engineers and stay hands-on, from framing the first question to writing the models we run in production.
 
-I’ve written **630 production dbt models**. My commits include **325,370 lines of source code** and **342,478 lines of documentation**.
+📊 Since I’m an analyst, here are a few numbers. I’ve written **630 dbt models** for production. In my commits, the docs actually outnumber the code — about **342k lines of documentation** and **325k lines of code**.
 
 ## 🛠 Technical stack
 
